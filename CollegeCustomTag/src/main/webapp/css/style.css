@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e9da68, #bd8fec);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 12px;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #eeeeee;
+    margin-bottom: 30px;
+}
+
+.college-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.college-icon {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.college-card h2 {
+    text-align: center;
+    color: #5635a5;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.info {
+    padding: 14px 10px;
+    border-bottom: 1px solid #eeeeee;
+    color: #333;
+    line-height: 1.5;
+}
+
+.info strong {
+    display: inline-block;
+    width: 110px;
+    color: #5635a5;
+}
+
+.footer {
+    text-align: center;
+    color: #764ba2;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    .college-card {
+        padding: 22px;
+    }
+
+    .info strong {
+        display: block;
+        width: auto;
+        margin-bottom: 5px;
+    }
+}
