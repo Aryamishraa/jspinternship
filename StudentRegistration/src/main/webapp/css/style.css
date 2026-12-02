@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 45px 20px;
+    color: #263c35;
+    background:
+        radial-gradient(circle at top left, rgba(211, 175, 104, 0.2), transparent 30%),
+        linear-gradient(135deg, #edf5ef, #f8f5ec 55%, #e5f0e8);
+}
+
+/* Page headings */
+h1, h2 {
+    text-align: center;
+    color: #124b38;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: -0.7px;
+}
+
+h2 {
+    font-size: 27px;
+}
+
+/* Registration form and result card */
+form, .container, .card, .result-card, main {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 38px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e4e9df;
+    border-top: 5px solid #c6a15b;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(24, 65, 47, 0.12);
+}
+
+/* Prevent double boxes when containers are nested */
+:is(form, .container, .card, .result-card, main) :is(form, .container, .card, .result-card, main) {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #285642;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Input fields */
+input, select {
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 12px;
+    border: 1px solid #d8e2d9;
+    border-radius: 9px;
+    background: #fbfdfb;
+    color: #263c35;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #267451;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(38, 116, 81, 0.12);
+}
+
+input::placeholder {
+    color: #9aa99f;
+}
+
+/* Submit button */
+button, input[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(120deg, #155c40, #24764f);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(120deg, #b28a45, #d2ae69);
+    color: #173d2d;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(178, 138, 69, 0.25);
+}
+
+/* Tables on result page */
+table {
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(24, 65, 47, 0.08);
+}
+
+th {
+    padding: 16px;
+    background: #155c40;
+    color: #ffffff;
+    text-align: left;
+}
+
+td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #e8eee8;
+    color: #354c40;
+}
+
+tr:hover td {
+    background: #f0f7f1;
+}
+
+/* Text and result messages */
+p {
+    margin: 12px 0;
+    line-height: 1.7;
+    color: #52675b;
+}
+
+.success {
+    color: #167448;
+    font-weight: 700;
+}
+
+.error {
+    color: #b54747;
+    font-weight: 700;
+}
+
+/* Links */
+a {
+    color: #176b48;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+a:hover {
+    color: #b28a45;
+    text-decoration: underline;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    form, .container, .card, .result-card, main {
+        padding: 23px;
+    }
+
+    :is(form, .container, .card, .result-card, main) :is(form, .container, .card, .result-card, main) {
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 10px 8px;
+    }
+}
